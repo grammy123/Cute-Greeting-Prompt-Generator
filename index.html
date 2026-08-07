@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Create cute, cheerful greeting image prompts for individual images and coordinated bundles."
+    >
+
+<link rel="icon" href="data:,">
+
+
+    <title>Cute Greeting Prompt Generator</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="hero">
+        <div class="sunny-glow" aria-hidden="true"></div>
+
+        <div class="hero-decoration" aria-hidden="true">
+            <span>🌸</span>
+            <span>✨</span>
+            <span>🌼</span>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Good Morning, Creator!</p>
+                <h1>Cute Greeting Prompt Generator</h1>
+
+                <p class="hero-description">
+                    Create cheerful image prompts featuring adorable characters,
+                    magical scenes, beautiful greetings, and positive affirmations.
+                </p>
+            </div>
+
+           <figure class="hero-character">
+    <span class="character-placeholder" role="img" aria-label="Cute garden mouse">🐭</span>
+</figure>
+        </div>
+    </header>
+
+    <main>
+        <section class="generator" aria-labelledby="generator-heading">
+            <div class="section-heading">
+                <p class="section-label">Let’s create something cute</p>
+                <h2 id="generator-heading">Choose Your Prompt Mode</h2>
+            </div>
+
+            <div class="mode-tabs" role="tablist" aria-label="Prompt mode">
+                <button
+                    class="tab-button active"
+                    id="single-tab"
+                    type="button"
+                    role="tab"
+                    aria-selected="true"
+                    aria-controls="single-panel"
+                    data-mode="single"
+                >
+                    Single Prompt
+                </button>
+
+                <button
+                    class="tab-button"
+                    id="bundle-tab"
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="bundle-panel"
+                    data-mode="bundle"
+                >
+                    Bundle Mode
+                </button>
+            </div>
+
+            <div
+                class="mode-panel active"
+                id="single-panel"
+                role="tabpanel"
+                aria-labelledby="single-tab"
+            >
+                <h3>Create One Prompt</h3>
+                <p>
+                    Make one complete greeting-image prompt using your selected choices.
+                </p>
+            </div>
+
+            <div
+                class="mode-panel"
+                id="bundle-panel"
+                role="tabpanel"
+                aria-labelledby="bundle-tab"
+                hidden
+            >
+                <h3>Create a Coordinated Bundle</h3>
+                <p>
+                    Make a matching collection of prompts, such as greetings for all
+                    seven days of the week.
+                </p>
+            </div>
+
+            <form id="prompt-form">
+                <input
+                    id="generator-mode"
+                    name="generatorMode"
+                    type="hidden"
+                    value="single"
+                >
+
+                <div class="choice-cards">
+                    <section class="choice-card" aria-labelledby="scene-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">🌸</span>
+
+                            <div>
+                                <p class="card-step">Step 1</p>
+                                <h3 id="scene-heading">Create the Scene</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="character">Character</label>
+
+                            <div class="field-with-lock">
+                                <select id="character" name="character">
+                                    <option value="">Choose a character</option>
+                                    <option value="mouse">Mouse</option>
+                                    <option value="bunny">Bunny</option>
+                                    <option value="bear">Bear</option>
+                                    <option value="kitten">Kitten</option>
+                                </select>
+
+                                <button
+                                    class="lock-button"
+                                    type="button"
+                                    aria-label="Lock character"
+                                    aria-pressed="false"
+                                    data-lock="character"
+                                >
+                                    🔓
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="setting">Setting</label>
+
+                            <div class="field-with-lock">
+                                <select id="setting" name="setting">
+                                    <option value="">Choose a setting</option>
+                                    <option value="magical garden">Magical garden</option>
+                                    <option value="colorful flower garden">
+                                        Colorful flower garden
+                                    </option>
+                                    <option value="sunny outdoor scene">
+                                        Sunny outdoor scene
+                                    </option>
+                                </select>
+
+                                <button
+                                    class="lock-button"
+                                    type="button"
+                                    aria-label="Lock setting"
+                                    aria-pressed="false"
+                                    data-lock="setting"
+                                >
+                                    🔓
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="activity">Activity</label>
+
+                            <div class="field-with-lock">
+                                <select id="activity" name="activity">
+                                    <option value="">Choose an activity</option>
+                                </select>
+
+                                <button
+                                    class="lock-button"
+                                    type="button"
+                                    aria-label="Lock activity"
+                                    aria-pressed="false"
+                                    data-lock="activity"
+                                >
+                                    🔓
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="mood">Mood</label>
+
+                            <div class="field-with-lock">
+                                <select id="mood" name="mood">
+                                    <option value="">Choose a mood</option>
+                                    <option value="cute and joyful">Cute and joyful</option>
+                                    <option value="bright and cheerful">
+                                        Bright and cheerful
+                                    </option>
+                                    <option value="sweet and magical">Sweet and magical</option>
+                                </select>
+
+                                <button
+                                    class="lock-button"
+                                    type="button"
+                                    aria-label="Lock mood"
+                                    aria-pressed="false"
+                                    data-lock="mood"
+                                >
+                                    🔓
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="choice-card" aria-labelledby="look-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">🎨</span>
+
+                            <div>
+                                <p class="card-step">Step 2</p>
+                                <h3 id="look-heading">Choose the Look</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="color-palette">Color Palette</label>
+
+                            <div class="field-with-lock">
+                                <select id="color-palette" name="colorPalette">
+                                    <option value="">Choose a color palette</option>
+                                    <option value="sunny golden yellow and cream">
+                                        Sunny golden yellow and cream
+                                    </option>
+                                    <option value="royal purple and cheerful pink">
+                                        Royal purple and cheerful pink
+                                    </option>
+                                    <option value="fresh green and flower colors">
+                                        Fresh green and flower colors
+                                    </option>
+                                    <option value="yellow purple pink green cream and warm brown">
+                                        Magical garden palette
+                                    </option>
+                                </select>
+
+                                <button
+                                    class="lock-button"
+                                    type="button"
+                                    aria-label="Lock color palette"
+                                    aria-pressed="false"
+                                    data-lock="color-palette"
+                                >
+                                    🔓
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="art-style">Art Style</label>
+
+                            <div class="field-with-lock">
+                                <select id="art-style" name="artStyle">
+                                    <option value="">Choose an art style</option>
+                                </select>
+
+                                <button
+                                    class="lock-button"
+                                    type="button"
+                                    aria-label="Lock art style"
+                                    aria-pressed="false"
+                                    data-lock="art-style"
+                                >
+                                    🔓
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="choice-card" aria-labelledby="message-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">💛</span>
+
+                            <div>
+                                <p class="card-step">Step 3</p>
+                                <h3 id="message-heading">Add the Message</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="greeting">Greeting or Day</label>
+
+                            <div class="field-with-lock">
+                                <select id="greeting" name="greeting">
+                                    <option value="">Choose a greeting</option>
+                                    <option value="Good Morning">Good Morning</option>
+                                    <option value="Good Afternoon">Good Afternoon</option>
+                                    <option value="Good Evening">Good Evening</option>
+                                    <option value="Good Night">Good Night</option>
+                                    <option value="Happy Monday">Happy Monday</option>
+                                    <option value="Happy Tuesday">Happy Tuesday</option>
+                                    <option value="Happy Wednesday">Happy Wednesday</option>
+                                    <option value="Happy Thursday">Happy Thursday</option>
+                                    <option value="Happy Friday">Happy Friday</option>
+                                    <option value="Happy Saturday">Happy Saturday</option>
+                                    <option value="Happy Sunday">Happy Sunday</option>
+                                    <option value="Hello, Sunshine">Hello, Sunshine</option>
+                                    <option value="Have a Beautiful Day">
+                                        Have a Beautiful Day
+                                    </option>
+                                    <option value="You've Got This">You’ve Got This</option>
+                                    <option value="custom">Custom greeting</option>
+                                </select>
+
+                                <button
+                                    class="lock-button"
+                                    type="button"
+                                    aria-label="Lock greeting"
+                                    aria-pressed="false"
+                                    data-lock="greeting"
+                                >
+                                    🔓
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="field-group custom-greeting-group" hidden>
+                            <label for="custom-greeting">Custom Greeting</label>
+
+                            <input
+                                id="custom-greeting"
+                                name="customGreeting"
+                                type="text"
+                                placeholder="Type your greeting"
+                            >
+                        </div>
+
+                        <div class="field-group">
+                            <label for="affirmation-theme">Affirmation Theme</label>
+
+                            <div class="field-with-lock">
+                                <select id="affirmation-theme" name="affirmationTheme">
+                                    <option value="">Choose an affirmation theme</option>
+                                </select>
+
+                                <button
+                                    class="lock-button"
+                                    type="button"
+                                    aria-label="Lock affirmation theme"
+                                    aria-pressed="false"
+                                    data-lock="affirmation-theme"
+                                >
+                                    🔓
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-details">Optional Custom Details</label>
+
+                            <div class="field-with-lock">
+                                <textarea
+                                    id="custom-details"
+                                    name="customDetails"
+                                    rows="5"
+                                    placeholder="Add anything special you want included"
+                                ></textarea>
+
+                                <button
+                                    class="lock-button"
+                                    type="button"
+                                    aria-label="Lock custom details"
+                                    aria-pressed="false"
+                                    data-lock="custom-details"
+                                >
+                                    🔓
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="generator-actions" aria-label="Generator actions">
+                    <button id="generate-button" class="primary-button" type="submit">
+                        Generate Prompt
+                    </button>
+
+                    <button id="surprise-button" class="secondary-button" type="button">
+                        Surprise Me
+                    </button>
+
+                    <button id="randomize-button" class="secondary-button" type="button">
+                        Randomize
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="results" aria-labelledby="results-heading">
+            <div class="section-heading">
+                <p class="section-label">Your creation</p>
+                <h2 id="results-heading">Generated Results</h2>
+            </div>
+
+            <div
+                id="single-output"
+                class="output-area single-output"
+                aria-live="polite"
+            >
+                <h3>Your Generated Prompt</h3>
+
+                <textarea
+                    id="generated-prompt"
+                    rows="12"
+                    readonly
+                    placeholder="Your finished image prompt will appear here."
+                ></textarea>
+            </div>
+
+            <div
+                id="bundle-output"
+                class="output-area bundle-output"
+                aria-live="polite"
+                hidden
+            >
+                <h3>Your Coordinated Prompt Bundle</h3>
+
+                <div id="bundle-prompt-list" class="bundle-prompt-list">
+                    <p>Your coordinated prompts will appear here.</p>
+                </div>
+            </div>
+
+            <div class="result-actions" aria-label="Result actions">
+                <button id="copy-button" class="primary-button" type="button">
+                    Copy
+                </button>
+
+                <button id="clear-button" class="secondary-button" type="button">
+                    Clear
+                </button>
+
+                <button id="generate-another-button" class="secondary-button" type="button">
+                    Generate Another
+                </button>
+            </div>
+
+            <p id="copy-message" class="status-message" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <div class="page-decoration" aria-hidden="true">
+        <span>🌷</span>
+        <span>✨</span>
+        <span>🌼</span>
+        <span>✨</span>
+        <span>🌸</span>
+    </div>
+</body>
+</html>
