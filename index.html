@@ -14,8 +14,8 @@
 
     <title>Cute Greeting Prompt Generator</title>
 
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=14">
+    <script src="js/script.js?v=14" defer></script>
 </head>
 
 <body>
@@ -45,8 +45,121 @@
         </div>
     </header>
 
+    <div
+    class="message-marquee"
+    aria-label="Create something cheerful, magical, and completely your own."
+>
+    <div class="message-marquee-track" aria-hidden="true">
+        <span class="message-marquee-text">
+            ✦ Create something cheerful, magical, and completely your own. ✦
+        </span>
+
+        <span class="message-marquee-text">
+            ✦ Create something cheerful, magical, and completely your own. ✦
+        </span>
+    </div>
+</div>
+
     <main>
+        <nav class="creative-tool-tabs" aria-label="Creative tools">
+            <button
+                id="image-prompts-tool-tab"
+                class="creative-tool-tab active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="image-prompts-tool-panel"
+                data-tool="image-prompts"
+            >
+                🎨 Image Prompts
+            </button>
+
+            <button
+                id="suno-music-tool-tab"
+                class="creative-tool-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="suno-music-tool-panel"
+                data-tool="suno-music"
+            >
+                🎵 Suno Music
+            </button>
+
+            <button
+                id="marketing-tool-tab"
+                class="creative-tool-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="marketing-tool-panel"
+                data-tool="marketing"
+            >
+                📣 Marketing
+            </button>
+
+            <button
+                id="video-animation-tool-tab"
+                class="creative-tool-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="video-animation-tool-panel"
+                data-tool="video-animation"
+            >
+                🎬 Video Animation
+            </button>
+
+            <button
+                id="custom-gpt-tool-tab"
+                class="creative-tool-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="custom-gpt-tool-panel"
+                data-tool="custom-gpt"
+            >
+                🤖 Custom GPT
+            </button>
+
+            <button
+                id="project-library-tool-tab"
+                class="creative-tool-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="project-library-tool-panel"
+                data-tool="project-library"
+            >
+                📚 Project Library
+            </button>
+        </nav>
+
+        <div
+            id="image-prompts-tool-panel"
+            class="creative-tool-panel active"
+            role="tabpanel"
+            aria-labelledby="image-prompts-tool-tab"
+        >
         <section class="generator" aria-labelledby="generator-heading">
+            <figure class="generator-corner-image">
+                <img
+                    src="assets/images/cozy-penguin-corner.png"
+                    alt="Cozy penguin holding a warm cup of coffee"
+                >
+            </figure>
+
+            <div class="floating-decorations" aria-hidden="true">
+    <span class="floating-decoration decoration-1">🌷</span>
+    <span class="floating-decoration decoration-2">✨</span>
+    <span class="floating-decoration decoration-3">🌼</span>
+    <span class="floating-decoration decoration-4">💖</span>
+    <span class="floating-decoration decoration-5">🌸</span>
+    <span class="floating-decoration decoration-6">✨</span>
+    <span class="floating-decoration decoration-7">🦋</span>
+    <span class="floating-decoration decoration-8">💫</span>
+</div>
+
             <div class="section-heading">
                 <p class="section-label">Let’s create something cute</p>
                 <h2 id="generator-heading">Choose Your Prompt Mode</h2>
@@ -111,6 +224,75 @@
                     type="hidden"
                     value="single"
                 >
+
+                <section
+                    id="single-preset-area"
+                    class="preset-area"
+                    aria-labelledby="single-preset-heading"
+                >
+                    <div class="preset-heading">
+                        <span class="card-icon" aria-hidden="true">✨</span>
+
+                        <div>
+                            <p class="card-step">Quick Start</p>
+                            <h3 id="single-preset-heading">Single Prompt Presets</h3>
+                            <p>Pick one to fill in matching choices automatically.</p>
+                        </div>
+                    </div>
+
+                    <div class="preset-grid">
+                        <button class="preset-button" type="button" data-preset="golden-good-morning">Golden Good Morning</button>
+                        <button class="preset-button" type="button" data-preset="rainy-garden-joy">Rainy Garden Joy</button>
+                        <button class="preset-button" type="button" data-preset="monday-motivation">Monday Motivation</button>
+                        <button class="preset-button" type="button" data-preset="tuesday-confidence">Tuesday Confidence</button>
+                        <button class="preset-button" type="button" data-preset="wednesday-encouragement">Wednesday Encouragement</button>
+                        <button class="preset-button" type="button" data-preset="thursday-gratitude">Thursday Gratitude</button>
+                        <button class="preset-button" type="button" data-preset="friday-celebration">Friday Celebration</button>
+                        <button class="preset-button" type="button" data-preset="saturday-self-care">Saturday Self-Care</button>
+                        <button class="preset-button" type="button" data-preset="sunday-peace">Sunday Peace</button>
+                        <button class="preset-button" type="button" data-preset="cozy-good-evening">Cozy Good Evening</button>
+                        <button class="preset-button" type="button" data-preset="dreamy-good-night">Dreamy Good Night</button>
+                        <button class="preset-button" type="button" data-preset="hello-sunshine">Hello Sunshine</button>
+                        <button class="preset-button" type="button" data-preset="magical-friendship">Magical Friendship</button>
+                        <button class="preset-button" type="button" data-preset="brave-new-beginning">Brave New Beginning</button>
+                        <button class="preset-button" type="button" data-preset="rainbow-positivity">Rainbow Positivity</button>
+                    </div>
+                </section>
+
+                <section
+                    id="bundle-preset-area"
+                    class="preset-area bundle-preset-area"
+                    aria-labelledby="bundle-preset-heading"
+                    hidden
+                >
+                    <div class="preset-heading">
+                        <span class="card-icon" aria-hidden="true">🎁</span>
+
+                        <div>
+                            <p class="card-step">Bundle Quick Start</p>
+                            <h3 id="bundle-preset-heading">Days of the Week Bundle Presets</h3>
+                            <p>Each preset creates Happy Monday through Happy Sunday with one coordinated theme.</p>
+                        </div>
+                    </div>
+
+                    <div class="preset-grid bundle-preset-grid">
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="days-of-the-week-bundle">Days of the Week Bundle</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="magical-garden-week">Magical Garden Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="rainy-day-joy-week">Rainy Day Joy Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="cozy-cottage-week">Cozy Cottage Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="dreamy-bedtime-week">Dreamy Bedtime Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="sunny-meadow-week">Sunny Meadow Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="beach-sunrise-week">Beach Sunrise Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="enchanted-forest-week">Enchanted Forest Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="candy-village-celebration-week">Candy Village Celebration Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="autumn-pumpkin-week">Autumn Pumpkin Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="winter-wonderland-week">Winter Wonderland Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="fairy-friendship-week">Fairy Friendship Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="storybook-library-week">Storybook Library Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="self-care-comfort-week">Self-Care Comfort Week</button>
+                        <button class="preset-button bundle-preset-button" type="button" data-preset="brave-dragon-adventure-week">Brave Dragon Adventure Week</button>
+                    </div>
+                </section>
 
                 <div class="choice-cards">
                     <section class="choice-card" aria-labelledby="scene-heading">
@@ -441,6 +623,10 @@
                     Copy
                 </button>
 
+                <button id="save-prompt-button" class="secondary-button" type="button">
+                    Save Prompt
+                </button>
+
                 <button id="clear-button" class="secondary-button" type="button">
                     Clear
                 </button>
@@ -452,6 +638,1299 @@
 
             <p id="copy-message" class="status-message" aria-live="polite"></p>
         </section>
+
+        <section
+            id="history-section"
+            class="history-section"
+            aria-labelledby="history-heading"
+        >
+            <div class="history-heading">
+                <div>
+                    <p class="section-label">Saved creations</p>
+                    <h2 id="history-heading">Prompt History</h2>
+                </div>
+
+                <button
+                    id="clear-history-button"
+                    class="secondary-button"
+                    type="button"
+                >
+                    Clear History
+                </button>
+            </div>
+
+            <div id="prompt-history-list" class="prompt-history-list">
+                <p class="history-empty">No saved prompts yet.</p>
+            </div>
+        </section>
+        </div>
+
+        <section
+            id="suno-music-tool-panel"
+            class="creative-tool-panel suno-music-tool"
+            role="tabpanel"
+            aria-labelledby="suno-music-tool-tab"
+            hidden
+        >
+            <div class="section-heading">
+                <p class="section-label">Turn your artwork into music</p>
+                <h2>Suno Music Package Generator</h2>
+                <p>
+                    Use your current image prompt to create a ready-to-copy
+                    song package for Suno.
+                </p>
+            </div>
+
+            <form id="suno-music-form" aria-label="Suno music package choices">
+                <section class="suno-inspiration-card" aria-labelledby="suno-inspiration-heading">
+                    <div class="card-heading">
+                        <span class="card-icon" aria-hidden="true">💡</span>
+
+                        <div>
+                            <p class="card-step">Song Inspiration</p>
+                            <h3 id="suno-inspiration-heading">Start With Your Image Prompt</h3>
+                        </div>
+                    </div>
+
+                    <label for="suno-image-prompt">Image Prompt Inspiration</label>
+                    <textarea
+                        id="suno-image-prompt"
+                        name="sunoImagePrompt"
+                        rows="7"
+                        placeholder="Generate an image prompt first, then use the button below to bring it here."
+                    ></textarea>
+
+                    <button
+                        id="use-current-image-prompt-button"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        Use Current Image Prompt
+                    </button>
+                </section>
+
+                <div class="suno-choice-grid">
+                    <section class="choice-card" aria-labelledby="suno-song-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">🎶</span>
+
+                            <div>
+                                <p class="card-step">Step 1</p>
+                                <h3 id="suno-song-heading">Choose the Song</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="suno-song-type">Song Type</label>
+                            <select id="suno-song-type" name="sunoSongType">
+                                <option value="full-song">Full Song</option>
+                                <option value="jingle">Jingle</option>
+                                <option value="lyrics-only">Lyrics Only</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="suno-genre">Genre</label>
+                            <select id="suno-genre" name="sunoGenre">
+                                <option value="">Choose a genre</option>
+                                <option value="afrobeats">Afrobeats</option>
+                                <option value="blues">Blues</option>
+                                <option value="children's music">Children's Music</option>
+                                <option value="christian and gospel">Christian and Gospel</option>
+                                <option value="country">Country</option>
+                                <option value="dance pop">Dance Pop</option>
+                                <option value="disco">Disco</option>
+                                <option value="edm">EDM</option>
+                                <option value="folk">Folk</option>
+                                <option value="funk">Funk</option>
+                                <option value="hip-hop">Hip-Hop</option>
+                                <option value="holiday">Holiday</option>
+                                <option value="indie pop">Indie Pop</option>
+                                <option value="jazz">Jazz</option>
+                                <option value="lo-fi">Lo-Fi</option>
+                                <option value="musical theater">Musical Theater</option>
+                                <option value="pop">Pop</option>
+                                <option value="pop rock">Pop Rock</option>
+                                <option value="r&amp;b">R&amp;B</option>
+                                <option value="reggae">Reggae</option>
+                                <option value="rock">Rock</option>
+                                <option value="soul">Soul</option>
+                                <option value="trap">Trap</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="suno-mood">Mood</label>
+                            <select id="suno-mood" name="sunoMood">
+                                <option value="">Choose a mood</option>
+                                <option value="bold and empowering">Bold and Empowering</option>
+                                <option value="calm and peaceful">Calm and Peaceful</option>
+                                <option value="cheerful and playful">Cheerful and Playful</option>
+                                <option value="dreamy and magical">Dreamy and Magical</option>
+                                <option value="emotional and heartfelt">Emotional and Heartfelt</option>
+                                <option value="energetic and exciting">Energetic and Exciting</option>
+                                <option value="hopeful and uplifting">Hopeful and Uplifting</option>
+                                <option value="romantic and warm">Romantic and Warm</option>
+                            </select>
+                        </div>
+                    </section>
+
+                    <section class="choice-card" aria-labelledby="suno-style-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">🎤</span>
+
+                            <div>
+                                <p class="card-step">Step 2</p>
+                                <h3 id="suno-style-heading">Shape the Sound</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="suno-vocal-gender">Vocal Gender</label>
+                            <select id="suno-vocal-gender" name="sunoVocalGender">
+                                <option value="automatic">Let the Generator Choose</option>
+                                <option value="female vocals">Female Vocals</option>
+                                <option value="male vocals">Male Vocals</option>
+                                <option value="mixed vocals">Mixed Vocals</option>
+                                <option value="no vocals">Instrumental / No Vocals</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group range-field">
+                            <div class="range-heading">
+                                <label for="suno-weirdness">Weirdness</label>
+                                <output id="suno-weirdness-value" for="suno-weirdness">35%</output>
+                            </div>
+
+                            <input
+                                id="suno-weirdness"
+                                name="sunoWeirdness"
+                                type="range"
+                                min="0"
+                                max="100"
+                                value="35"
+                            >
+                        </div>
+
+                        <div class="field-group range-field">
+                            <div class="range-heading">
+                                <label for="suno-style-influence">Style Influence</label>
+                                <output id="suno-style-influence-value" for="suno-style-influence">70%</output>
+                            </div>
+
+                            <input
+                                id="suno-style-influence"
+                                name="sunoStyleInfluence"
+                                type="range"
+                                min="0"
+                                max="100"
+                                value="70"
+                            >
+                        </div>
+
+                        <div class="field-group">
+                            <label for="suno-custom-details">Custom Song Details</label>
+                            <textarea
+                                id="suno-custom-details"
+                                name="sunoCustomDetails"
+                                rows="5"
+                                placeholder="Add instruments, special words, a theme, or anything else you want included."
+                            ></textarea>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="generator-actions" role="group" aria-label="Suno generator actions">
+                    <button id="generate-suno-package-button" class="primary-button" type="submit">
+                        Generate Suno Package
+                    </button>
+
+                    <button id="randomize-suno-button" class="secondary-button" type="button">
+                        Randomize
+                    </button>
+
+                    <button id="clear-suno-button" class="secondary-button" type="button">
+                        Clear
+                    </button>
+                </div>
+            </form>
+
+            <section
+                id="suno-results"
+                class="suno-results"
+                aria-labelledby="suno-results-heading"
+                hidden
+            >
+                <div class="section-heading">
+                    <p class="section-label">Your music creation</p>
+                    <h2 id="suno-results-heading">Ready-to-Copy Suno Package</h2>
+                </div>
+
+                <div class="suno-result-grid">
+                    <article class="suno-result-card">
+                        <div class="result-card-heading">
+                            <h3>Song Title</h3>
+                            <button class="secondary-button suno-copy-button" type="button" data-copy-target="suno-title-output">Copy</button>
+                        </div>
+                        <textarea id="suno-title-output" rows="2" readonly></textarea>
+                    </article>
+
+                    <article class="suno-result-card">
+                        <div class="result-card-heading">
+                            <h3>Inspiration</h3>
+                            <button class="secondary-button suno-copy-button" type="button" data-copy-target="suno-inspiration-output">Copy</button>
+                        </div>
+                        <textarea id="suno-inspiration-output" rows="5" readonly></textarea>
+                    </article>
+
+                    <article class="suno-result-card suno-lyrics-card">
+                        <div class="result-card-heading">
+                            <h3>Lyrics</h3>
+                            <button class="secondary-button suno-copy-button" type="button" data-copy-target="suno-lyrics-output">Copy</button>
+                        </div>
+                        <textarea id="suno-lyrics-output" rows="20" readonly></textarea>
+                    </article>
+
+                    <article class="suno-result-card">
+                        <div class="result-card-heading">
+                            <h3>Styles</h3>
+                            <button class="secondary-button suno-copy-button" type="button" data-copy-target="suno-styles-output">Copy</button>
+                        </div>
+                        <textarea id="suno-styles-output" rows="5" readonly></textarea>
+                    </article>
+
+                    <article class="suno-result-card compact-result-card">
+                        <div class="result-card-heading">
+                            <h3>Genre</h3>
+                            <button class="secondary-button suno-copy-button" type="button" data-copy-target="suno-genre-output">Copy</button>
+                        </div>
+                        <textarea id="suno-genre-output" rows="2" readonly></textarea>
+                    </article>
+
+                    <article class="suno-result-card compact-result-card">
+                        <div class="result-card-heading">
+                            <h3>Vocal Gender</h3>
+                            <button class="secondary-button suno-copy-button" type="button" data-copy-target="suno-vocal-output">Copy</button>
+                        </div>
+                        <textarea id="suno-vocal-output" rows="2" readonly></textarea>
+                    </article>
+
+                    <article class="suno-result-card compact-result-card">
+                        <div class="result-card-heading">
+                            <h3>Weirdness</h3>
+                            <button class="secondary-button suno-copy-button" type="button" data-copy-target="suno-weirdness-output">Copy</button>
+                        </div>
+                        <textarea id="suno-weirdness-output" rows="2" readonly></textarea>
+                    </article>
+
+                    <article class="suno-result-card compact-result-card">
+                        <div class="result-card-heading">
+                            <h3>Style Influence</h3>
+                            <button class="secondary-button suno-copy-button" type="button" data-copy-target="suno-style-influence-output">Copy</button>
+                        </div>
+                        <textarea id="suno-style-influence-output" rows="2" readonly></textarea>
+                    </article>
+                </div>
+
+                <div class="result-actions" role="group" aria-label="Suno result actions">
+                    <button id="copy-suno-package-button" class="primary-button" type="button">
+                        Copy Everything
+                    </button>
+
+                    <button id="save-suno-project-button" class="secondary-button" type="button">
+                        Save to Project Library
+                    </button>
+
+                    <a
+                        id="create-music-suno-link"
+                        class="primary-button button-link"
+                        href="https://suno.com/create"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Create Music in Suno
+                    </a>
+                </div>
+
+                <p id="suno-status-message" class="status-message" aria-live="polite"></p>
+            </section>
+        </section>
+
+        <section
+            id="marketing-tool-panel"
+            class="creative-tool-panel marketing-tool"
+            role="tabpanel"
+            aria-labelledby="marketing-tool-tab"
+            hidden
+        >
+            <div class="section-heading">
+                <p class="section-label">Promote your creation</p>
+                <h2>Complete Marketing Package</h2>
+                <p>
+                    Turn your current image prompt into product copy, social
+                    content, advertisements, email copy, and a professional
+                    mockup prompt.
+                </p>
+            </div>
+
+            <form id="marketing-form" aria-label="Marketing package choices">
+                <section
+                    class="marketing-inspiration-card"
+                    aria-labelledby="marketing-inspiration-heading"
+                >
+                    <div class="card-heading">
+                        <span class="card-icon" aria-hidden="true">🎨</span>
+
+                        <div>
+                            <p class="card-step">Product Inspiration</p>
+                            <h3 id="marketing-inspiration-heading">Start With Your Product Inspiration</h3>
+                        </div>
+                    </div>
+
+                    <label for="marketing-image-prompt">Image Prompt or Product Inspiration</label>
+                    <textarea
+                        id="marketing-image-prompt"
+                        name="marketingImagePrompt"
+                        rows="7"
+                        placeholder="Generate an image prompt first, then bring it here with the button below."
+                    ></textarea>
+
+                    <button
+                        id="use-current-prompt-marketing-button"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        Use Current Image Prompt
+                    </button>
+                </section>
+
+                <div class="marketing-choice-grid">
+                    <section class="choice-card" aria-labelledby="marketing-product-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">🛍️</span>
+
+                            <div>
+                                <p class="card-step">Step 1</p>
+                                <h3 id="marketing-product-heading">Product Details</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="marketing-product-name">Product Name</label>
+                            <input
+                                id="marketing-product-name"
+                                name="marketingProductName"
+                                type="text"
+                                placeholder="Example: Happy Garden PNG Bundle"
+                            >
+                        </div>
+
+                        <div class="field-group">
+                            <label for="marketing-product-type">Product Type</label>
+                            <select id="marketing-product-type" name="marketingProductType">
+                                <option value="">Choose a product type</option>
+                                <option value="activity book">Activity Book</option>
+                                <option value="calendar">Calendar</option>
+                                <option value="clipart bundle">Clipart Bundle</option>
+                                <option value="coloring pages">Coloring Pages</option>
+                                <option value="digital art bundle">Digital Art Bundle</option>
+                                <option value="digital planner">Digital Planner</option>
+                                <option value="greeting card bundle">Greeting Card Bundle</option>
+                                <option value="journal">Journal</option>
+                                <option value="mockup bundle">Mockup Bundle</option>
+                                <option value="png bundle">PNG Bundle</option>
+                                <option value="printable">Printable</option>
+                                <option value="prompt generator">Prompt Generator</option>
+                                <option value="social media template">Social Media Template</option>
+                                <option value="sticker bundle">Sticker Bundle</option>
+                                <option value="sublimation design">Sublimation Design</option>
+                                <option value="template bundle">Template Bundle</option>
+                                <option value="wall art">Wall Art</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="marketing-price">Price or Special Offer</label>
+                            <input
+                                id="marketing-price"
+                                name="marketingPrice"
+                                type="text"
+                                placeholder="Example: $7 or 20% off"
+                            >
+                        </div>
+
+                        <div class="field-group">
+                            <label for="marketing-business-name">Business Name</label>
+                            <input
+                                id="marketing-business-name"
+                                name="marketingBusinessName"
+                                type="text"
+                                value="GlamorousGrammyGlowUp"
+                            >
+                        </div>
+
+                        <div class="field-group">
+                            <label for="marketing-website">Website</label>
+                            <input
+                                id="marketing-website"
+                                name="marketingWebsite"
+                                type="url"
+                                value="https://glamhustlehub.com"
+                            >
+                        </div>
+                    </section>
+
+                    <section class="choice-card" aria-labelledby="marketing-message-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">💬</span>
+
+                            <div>
+                                <p class="card-step">Step 2</p>
+                                <h3 id="marketing-message-heading">Shape the Message</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="marketing-audience">Who Is It For?</label>
+                            <input
+                                id="marketing-audience"
+                                name="marketingAudience"
+                                type="text"
+                                placeholder="Example: crafters, small-business owners, or everyone"
+                            >
+                        </div>
+
+                        <div class="field-group">
+                            <label for="marketing-tone">Marketing Tone</label>
+                            <select id="marketing-tone" name="marketingTone">
+                                <option value="cheerful and friendly">Cheerful and Friendly</option>
+                                <option value="bold and exciting">Bold and Exciting</option>
+                                <option value="cozy and heartfelt">Cozy and Heartfelt</option>
+                                <option value="fun and playful">Fun and Playful</option>
+                                <option value="luxurious and polished">Luxurious and Polished</option>
+                                <option value="professional and trustworthy">Professional and Trustworthy</option>
+                                <option value="warm and encouraging">Warm and Encouraging</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="marketing-primary-platform">Primary Platform</label>
+                            <select id="marketing-primary-platform" name="marketingPrimaryPlatform">
+                                <option value="all major social platforms">All Major Platforms</option>
+                                <option value="facebook">Facebook</option>
+                                <option value="instagram">Instagram</option>
+                                <option value="pinterest">Pinterest</option>
+                                <option value="tiktok">TikTok</option>
+                                <option value="youtube">YouTube</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="marketing-custom-details">Custom Marketing Instructions</label>
+                            <textarea
+                                id="marketing-custom-details"
+                                name="marketingCustomDetails"
+                                rows="6"
+                                placeholder="Add benefits, special features, keywords, or anything else the package should mention."
+                            ></textarea>
+                        </div>
+                    </section>
+
+                    <section
+                        class="choice-card marketing-mockup-card"
+                        aria-labelledby="marketing-mockup-heading"
+                    >
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">☕</span>
+
+                            <div>
+                                <p class="card-step">Step 3</p>
+                                <h3 id="marketing-mockup-heading">Build the Mockup Prompt</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="mockup-product-type">Mockup Type</label>
+                            <select id="mockup-product-type" name="mockupProductType">
+                                <option value="">Choose a mockup type</option>
+                                <option value="calendar">Calendar</option>
+                                <option value="coffee mug">Coffee Mug</option>
+                                <option value="cup wrap">Cup Wrap</option>
+                                <option value="hoodie">Hoodie</option>
+                                <option value="journal">Journal</option>
+                                <option value="notebook">Notebook</option>
+                                <option value="phone case">Phone Case</option>
+                                <option value="pillow">Pillow</option>
+                                <option value="sticker sheet">Sticker Sheet</option>
+                                <option value="t-shirt">T-Shirt</option>
+                                <option value="tote bag">Tote Bag</option>
+                                <option value="tumbler">Tumbler</option>
+                                <option value="wall art">Wall Art</option>
+                                <option value="custom">Custom Mockup</option>
+                            </select>
+                        </div>
+
+                        <div id="custom-mockup-type-group" class="field-group" hidden>
+                            <label for="custom-mockup-type">Custom Mockup Type</label>
+                            <input
+                                id="custom-mockup-type"
+                                name="customMockupType"
+                                type="text"
+                                placeholder="Enter any product you want"
+                            >
+                        </div>
+
+                        <div class="field-group">
+                            <label for="mockup-scene-style">Mockup Scene</label>
+                            <select id="mockup-scene-style" name="mockupSceneStyle">
+                                <option value="bright professional product studio">Bright Product Studio</option>
+                                <option value="cozy lifestyle setting">Cozy Lifestyle Setting</option>
+                                <option value="clean flat-lay arrangement">Clean Flat-Lay</option>
+                                <option value="colorful creative workspace">Colorful Creative Workspace</option>
+                                <option value="elegant luxury setting">Elegant Luxury Setting</option>
+                                <option value="festive seasonal setting">Festive Seasonal Setting</option>
+                                <option value="minimal white studio">Minimal White Studio</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="mockup-format">Image Format</label>
+                            <select id="mockup-format" name="mockupFormat">
+                                <option value="square 1:1 composition">Square 1:1</option>
+                                <option value="vertical 4:5 composition">Vertical 4:5</option>
+                                <option value="vertical 2:3 composition">Vertical 2:3</option>
+                                <option value="wide 16:9 composition">Wide 16:9</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="mockup-custom-text">Custom Mockup Instructions</label>
+                            <textarea
+                                id="mockup-custom-text"
+                                name="mockupCustomText"
+                                rows="5"
+                                placeholder="Example: Add pink flowers, show three sticker sizes, or place the mug beside a gift box."
+                            ></textarea>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="generator-actions" role="group" aria-label="Marketing generator actions">
+                    <button id="generate-marketing-package-button" class="primary-button" type="submit">
+                        Generate Complete Package
+                    </button>
+
+                    <button id="randomize-marketing-button" class="secondary-button" type="button">
+                        Randomize
+                    </button>
+
+                    <button id="clear-marketing-button" class="secondary-button" type="button">
+                        Clear
+                    </button>
+                </div>
+            </form>
+
+            <section
+                id="marketing-results"
+                class="marketing-results"
+                aria-labelledby="marketing-results-heading"
+                hidden
+            >
+                <div class="section-heading">
+                    <p class="section-label">Ready to promote</p>
+                    <h2 id="marketing-results-heading">Your Complete Marketing Package</h2>
+                </div>
+
+                <div class="marketing-result-grid">
+                    <article class="marketing-result-card">
+                        <div class="result-card-heading">
+                            <h3>Product Title</h3>
+                            <button class="secondary-button marketing-copy-button" type="button" data-copy-target="marketing-title-output">Copy</button>
+                        </div>
+                        <textarea id="marketing-title-output" rows="3" readonly></textarea>
+                    </article>
+
+                    <article class="marketing-result-card">
+                        <div class="result-card-heading">
+                            <h3>Short Description</h3>
+                            <button class="secondary-button marketing-copy-button" type="button" data-copy-target="marketing-short-description-output">Copy</button>
+                        </div>
+                        <textarea id="marketing-short-description-output" rows="5" readonly></textarea>
+                    </article>
+
+                    <article class="marketing-result-card wide-result-card">
+                        <div class="result-card-heading">
+                            <h3>Complete Product Description</h3>
+                            <button class="secondary-button marketing-copy-button" type="button" data-copy-target="marketing-full-description-output">Copy</button>
+                        </div>
+                        <textarea id="marketing-full-description-output" rows="15" readonly></textarea>
+                    </article>
+
+                    <article class="marketing-result-card wide-result-card">
+                        <div class="result-card-heading">
+                            <h3>Social-Media Captions</h3>
+                            <button class="secondary-button marketing-copy-button" type="button" data-copy-target="marketing-social-output">Copy</button>
+                        </div>
+                        <textarea id="marketing-social-output" rows="15" readonly></textarea>
+                    </article>
+
+                    <article class="marketing-result-card">
+                        <div class="result-card-heading">
+                            <h3>Hashtags</h3>
+                            <button class="secondary-button marketing-copy-button" type="button" data-copy-target="marketing-hashtags-output">Copy</button>
+                        </div>
+                        <textarea id="marketing-hashtags-output" rows="8" readonly></textarea>
+                    </article>
+
+                    <article class="marketing-result-card">
+                        <div class="result-card-heading">
+                            <h3>Advertisement Copy</h3>
+                            <button class="secondary-button marketing-copy-button" type="button" data-copy-target="marketing-ad-output">Copy</button>
+                        </div>
+                        <textarea id="marketing-ad-output" rows="8" readonly></textarea>
+                    </article>
+
+                    <article class="marketing-result-card wide-result-card">
+                        <div class="result-card-heading">
+                            <h3>Promotional Email</h3>
+                            <button class="secondary-button marketing-copy-button" type="button" data-copy-target="marketing-email-output">Copy</button>
+                        </div>
+                        <textarea id="marketing-email-output" rows="15" readonly></textarea>
+                    </article>
+
+                    <article class="marketing-result-card">
+                        <div class="result-card-heading">
+                            <h3>Calls to Action</h3>
+                            <button class="secondary-button marketing-copy-button" type="button" data-copy-target="marketing-cta-output">Copy</button>
+                        </div>
+                        <textarea id="marketing-cta-output" rows="8" readonly></textarea>
+                    </article>
+
+                    <article class="marketing-result-card wide-result-card mockup-result-card">
+                        <div class="result-card-heading">
+                            <h3>AI Mockup Prompt</h3>
+                            <button class="secondary-button marketing-copy-button" type="button" data-copy-target="marketing-mockup-output">Copy</button>
+                        </div>
+                        <textarea id="marketing-mockup-output" rows="13" readonly></textarea>
+                    </article>
+                </div>
+
+                <div class="result-actions" role="group" aria-label="Marketing result actions">
+                    <button id="copy-marketing-package-button" class="primary-button" type="button">
+                        Copy Everything
+                    </button>
+
+                    <button id="save-marketing-project-button" class="secondary-button" type="button">
+                        Save to Project Library
+                    </button>
+                </div>
+
+                <p id="marketing-status-message" class="status-message" aria-live="polite"></p>
+            </section>
+        </section>
+
+        <section
+            id="video-animation-tool-panel"
+            class="creative-tool-panel video-animation-tool"
+            role="tabpanel"
+            aria-labelledby="video-animation-tool-tab"
+            hidden
+        >
+            <div class="section-heading">
+                <p class="section-label">Bring your ideas to life</p>
+                <h2>Video Animation Prompt Generator</h2>
+                <p>
+                    Create one short animation or a longer connected video made
+                    from segments that never exceed eight seconds.
+                </p>
+            </div>
+
+            <form id="video-animation-form" aria-label="Video animation choices">
+                <section
+                    class="video-inspiration-card"
+                    aria-labelledby="video-inspiration-heading"
+                >
+                    <div class="card-heading">
+                        <span class="card-icon" aria-hidden="true">🎞️</span>
+
+                        <div>
+                            <p class="card-step">Video Inspiration</p>
+                            <h3 id="video-inspiration-heading">Choose What You Want to Animate</h3>
+                        </div>
+                    </div>
+
+                    <label for="video-source-prompt">Image Prompt or New Video Idea</label>
+                    <textarea
+                        id="video-source-prompt"
+                        name="videoSourcePrompt"
+                        rows="7"
+                        placeholder="Use your current image prompt or type a completely new video idea."
+                    ></textarea>
+
+                    <button
+                        id="use-current-prompt-video-button"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        Use Current Image Prompt
+                    </button>
+                </section>
+
+                <div class="video-choice-grid">
+                    <section class="choice-card" aria-labelledby="video-setup-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">⚙️</span>
+
+                            <div>
+                                <p class="card-step">Step 1</p>
+                                <h3 id="video-setup-heading">Video Setup</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="video-creation-mode">Creation Mode</label>
+                            <select id="video-creation-mode" name="videoCreationMode">
+                                <option value="image-to-video">Animate the Current Image</option>
+                                <option value="text-to-video">Create a New Text-to-Video Scene</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="video-duration">Total Video Length</label>
+                            <select id="video-duration" name="videoDuration">
+                                <option value="8">8 Seconds</option>
+                                <option value="20">20 Seconds</option>
+                                <option value="30">30 Seconds</option>
+                                <option value="45">45 Seconds</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="video-format">Video Format</label>
+                            <select id="video-format" name="videoFormat">
+                                <option value="vertical 9:16 mobile video">Vertical 9:16</option>
+                                <option value="square 1:1 video">Square 1:1</option>
+                                <option value="landscape 16:9 video">Landscape 16:9</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="video-visual-style">Visual Style</label>
+                            <select id="video-visual-style" name="videoVisualStyle">
+                                <option value="preserve the original artwork style exactly">Preserve Original Artwork</option>
+                                <option value="bright polished commercial animation">Bright Commercial</option>
+                                <option value="cinematic storybook animation">Cinematic Storybook</option>
+                                <option value="cute bouncy character animation">Cute and Bouncy</option>
+                                <option value="dreamy magical animation">Dreamy and Magical</option>
+                                <option value="gentle cozy animation">Gentle and Cozy</option>
+                                <option value="high-energy social media animation">High-Energy Social Media</option>
+                                <option value="luxurious elegant animation">Luxurious and Elegant</option>
+                            </select>
+                        </div>
+                    </section>
+
+                    <section class="choice-card" aria-labelledby="video-direction-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">🎥</span>
+
+                            <div>
+                                <p class="card-step">Step 2</p>
+                                <h3 id="video-direction-heading">Direct the Movement</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="video-camera-motion">Camera Movement</label>
+                            <select id="video-camera-motion" name="videoCameraMotion">
+                                <option value="slow cinematic push-in">Slow Cinematic Push-In</option>
+                                <option value="gentle left-to-right pan">Gentle Side Pan</option>
+                                <option value="smooth orbit around the subject">Smooth Orbit</option>
+                                <option value="soft pull-back reveal">Soft Pull-Back Reveal</option>
+                                <option value="steady close-up with subtle movement">Steady Close-Up</option>
+                                <option value="dynamic tracking movement">Dynamic Tracking</option>
+                                <option value="locked camera with character movement only">Locked Camera</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="video-motion-level">Animation Intensity</label>
+                            <select id="video-motion-level" name="videoMotionLevel">
+                                <option value="gentle natural movement">Gentle</option>
+                                <option value="moderate expressive movement">Moderate</option>
+                                <option value="energetic playful movement">Energetic</option>
+                                <option value="dramatic cinematic movement">Dramatic</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="video-narration-style">Words and Narration</label>
+                            <select id="video-narration-style" name="videoNarrationStyle">
+                                <option value="no narration">No Narration</option>
+                                <option value="short voiceover narration">Short Voiceover</option>
+                                <option value="short on-screen text">On-Screen Text</option>
+                                <option value="voiceover with matching on-screen text">Voiceover and On-Screen Text</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="video-custom-directions">Custom Video Directions</label>
+                            <textarea
+                                id="video-custom-directions"
+                                name="videoCustomDirections"
+                                rows="6"
+                                placeholder="Add actions, a short message, music mood, transitions, or anything special you want included."
+                            ></textarea>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="generator-actions" role="group" aria-label="Video generator actions">
+                    <button id="generate-video-package-button" class="primary-button" type="submit">
+                        Generate Video Package
+                    </button>
+
+                    <button id="randomize-video-button" class="secondary-button" type="button">
+                        Randomize
+                    </button>
+
+                    <button id="clear-video-button" class="secondary-button" type="button">
+                        Clear
+                    </button>
+                </div>
+            </form>
+
+            <section
+                id="video-results"
+                class="video-results"
+                aria-labelledby="video-results-heading"
+                hidden
+            >
+                <div class="section-heading">
+                    <p class="section-label">Ready to animate</p>
+                    <h2 id="video-results-heading">Your Connected Video Package</h2>
+                </div>
+
+                <div class="video-result-grid">
+                    <article class="video-result-card">
+                        <div class="result-card-heading">
+                            <h3>Overall Video Concept</h3>
+                            <button class="secondary-button video-copy-button" type="button" data-copy-target="video-concept-output">Copy</button>
+                        </div>
+                        <textarea id="video-concept-output" rows="7" readonly></textarea>
+                    </article>
+
+                    <article class="video-result-card">
+                        <div class="result-card-heading">
+                            <h3>Continuity Guide</h3>
+                            <button class="secondary-button video-copy-button" type="button" data-copy-target="video-continuity-output">Copy</button>
+                        </div>
+                        <textarea id="video-continuity-output" rows="7" readonly></textarea>
+                    </article>
+
+                    <article class="video-result-card wide-result-card">
+                        <div class="result-card-heading">
+                            <h3>Master Style Prompt</h3>
+                            <button class="secondary-button video-copy-button" type="button" data-copy-target="video-master-style-output">Copy</button>
+                        </div>
+                        <textarea id="video-master-style-output" rows="9" readonly></textarea>
+                    </article>
+
+                    <section
+                        class="video-segments-section"
+                        aria-labelledby="video-segments-heading"
+                    >
+                        <div class="video-segments-heading">
+                            <div>
+                                <p class="section-label">Eight seconds or less</p>
+                                <h3 id="video-segments-heading">Connected Video Segments</h3>
+                            </div>
+
+                            <button id="copy-all-video-segments-button" class="secondary-button" type="button">
+                                Copy All Segments
+                            </button>
+                        </div>
+
+                        <div id="video-segment-list" class="video-segment-list"></div>
+                    </section>
+
+                    <article class="video-result-card wide-result-card">
+                        <div class="result-card-heading">
+                            <h3>Negative Prompt</h3>
+                            <button class="secondary-button video-copy-button" type="button" data-copy-target="video-negative-output">Copy</button>
+                        </div>
+                        <textarea id="video-negative-output" rows="7" readonly></textarea>
+                    </article>
+                </div>
+
+                <div class="result-actions" role="group" aria-label="Video result actions">
+                    <button id="copy-video-package-button" class="primary-button" type="button">
+                        Copy Everything
+                    </button>
+
+                    <button id="save-video-project-button" class="secondary-button" type="button">
+                        Save to Project Library
+                    </button>
+                </div>
+
+                <p id="video-status-message" class="status-message" aria-live="polite"></p>
+            </section>
+        </section>
+
+        <section
+            id="custom-gpt-tool-panel"
+            class="creative-tool-panel custom-gpt-tool"
+            role="tabpanel"
+            aria-labelledby="custom-gpt-tool-tab"
+            hidden
+        >
+            <div class="section-heading">
+                <p class="section-label">Build your own assistant</p>
+                <h2>Custom GPT Package Generator</h2>
+                <p>
+                    Create a complete ready-to-paste setup package for a helpful,
+                    focused, and personality-filled Custom GPT.
+                </p>
+            </div>
+
+            <form id="custom-gpt-form" aria-label="Custom GPT setup choices">
+                <section
+                    class="custom-gpt-inspiration-card"
+                    aria-labelledby="custom-gpt-inspiration-heading"
+                >
+                    <div class="card-heading">
+                        <span class="card-icon" aria-hidden="true">💡</span>
+
+                        <div>
+                            <p class="card-step">GPT Inspiration</p>
+                            <h3 id="custom-gpt-inspiration-heading">Describe What Your GPT Should Do</h3>
+                        </div>
+                    </div>
+
+                    <label for="custom-gpt-source-prompt">GPT Idea or Source Prompt</label>
+                    <textarea
+                        id="custom-gpt-source-prompt"
+                        name="customGptSourcePrompt"
+                        rows="7"
+                        placeholder="Example: Help users create cheerful image prompts, plan product bundles, and write matching marketing content."
+                    ></textarea>
+
+                    <button
+                        id="use-current-prompt-custom-gpt-button"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        Use Current Image Prompt
+                    </button>
+                </section>
+
+                <div class="custom-gpt-choice-grid">
+                    <section class="choice-card" aria-labelledby="custom-gpt-purpose-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">🎯</span>
+
+                            <div>
+                                <p class="card-step">Step 1</p>
+                                <h3 id="custom-gpt-purpose-heading">Define Its Purpose</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-name">GPT Name</label>
+                            <input
+                                id="custom-gpt-name"
+                                name="customGptName"
+                                type="text"
+                                placeholder="Leave blank for a generated name"
+                            >
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-category">GPT Category</label>
+                            <select id="custom-gpt-category" name="customGptCategory">
+                                <option value="creative assistant">Creative Assistant</option>
+                                <option value="business helper">Business Helper</option>
+                                <option value="content creator assistant">Content Creator Assistant</option>
+                                <option value="custom prompt generator">Custom Prompt Generator</option>
+                                <option value="digital product assistant">Digital Product Assistant</option>
+                                <option value="educational tutor">Educational Tutor</option>
+                                <option value="image prompt assistant">Image Prompt Assistant</option>
+                                <option value="marketing assistant">Marketing Assistant</option>
+                                <option value="music and lyrics assistant">Music and Lyrics Assistant</option>
+                                <option value="organization and planning assistant">Organization and Planning Assistant</option>
+                                <option value="social media assistant">Social Media Assistant</option>
+                                <option value="video prompt assistant">Video Prompt Assistant</option>
+                                <option value="writing assistant">Writing Assistant</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-main-goal">Main Goal</label>
+                            <textarea
+                                id="custom-gpt-main-goal"
+                                name="customGptMainGoal"
+                                rows="5"
+                                placeholder="What is the most important result this GPT should help users achieve?"
+                            ></textarea>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-users">Who It Should Help</label>
+                            <input
+                                id="custom-gpt-users"
+                                name="customGptUsers"
+                                type="text"
+                                placeholder="Example: beginners, creators, or small-business owners"
+                            >
+                        </div>
+                    </section>
+
+                    <section class="choice-card" aria-labelledby="custom-gpt-behavior-heading">
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">💬</span>
+
+                            <div>
+                                <p class="card-step">Step 2</p>
+                                <h3 id="custom-gpt-behavior-heading">Choose Its Personality</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-tone">Voice and Tone</label>
+                            <select id="custom-gpt-tone" name="customGptTone">
+                                <option value="warm, encouraging, and beginner-friendly">Warm and Beginner-Friendly</option>
+                                <option value="cheerful, playful, and creative">Cheerful and Creative</option>
+                                <option value="clear, calm, and patient">Clear and Patient</option>
+                                <option value="confident, polished, and professional">Polished and Professional</option>
+                                <option value="funny, lively, and conversational">Funny and Conversational</option>
+                                <option value="luxurious, elegant, and refined">Luxurious and Refined</option>
+                                <option value="motivating, energetic, and direct">Motivating and Direct</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-guidance-style">Guidance Style</label>
+                            <select id="custom-gpt-guidance-style" name="customGptGuidanceStyle">
+                                <option value="guide users one small step at a time">One Small Step at a Time</option>
+                                <option value="give concise answers with optional extra detail">Concise With Optional Detail</option>
+                                <option value="ask a few important questions before creating">Ask Important Questions First</option>
+                                <option value="provide complete ready-to-use results immediately">Complete Results Immediately</option>
+                                <option value="collaborate conversationally and offer useful choices">Conversational Collaboration</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-must-do">Important Things It Must Do</label>
+                            <textarea
+                                id="custom-gpt-must-do"
+                                name="customGptMustDo"
+                                rows="5"
+                                placeholder="Example: preserve exact wording, give copy-ready results, and remember approved choices."
+                            ></textarea>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-must-avoid">Things It Must Avoid</label>
+                            <textarea
+                                id="custom-gpt-must-avoid"
+                                name="customGptMustAvoid"
+                                rows="5"
+                                placeholder="Example: avoid jargon, long questionnaires, repeated ideas, and unnecessary changes."
+                            ></textarea>
+                        </div>
+                    </section>
+
+                    <section
+                        class="choice-card custom-gpt-brand-card"
+                        aria-labelledby="custom-gpt-brand-heading"
+                    >
+                        <div class="card-heading">
+                            <span class="card-icon" aria-hidden="true">✨</span>
+
+                            <div>
+                                <p class="card-step">Step 3</p>
+                                <h3 id="custom-gpt-brand-heading">Add the Finishing Details</h3>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-brand-colors">Profile-Image Colors</label>
+                            <input
+                                id="custom-gpt-brand-colors"
+                                name="customGptBrandColors"
+                                type="text"
+                                value="royal purple, silver, white, and a little black"
+                            >
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-profile-style">Profile-Image Style</label>
+                            <select id="custom-gpt-profile-style" name="customGptProfileStyle">
+                                <option value="polished premium mascot logo">Premium Mascot Logo</option>
+                                <option value="cute glossy 3D icon">Cute Glossy 3D Icon</option>
+                                <option value="elegant luxury emblem">Elegant Luxury Emblem</option>
+                                <option value="friendly illustrated character">Friendly Illustrated Character</option>
+                                <option value="minimal professional icon">Minimal Professional Icon</option>
+                                <option value="playful colorful badge">Playful Colorful Badge</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="custom-gpt-extra-details">Extra Instructions</label>
+                            <textarea
+                                id="custom-gpt-extra-details"
+                                name="customGptExtraDetails"
+                                rows="5"
+                                placeholder="Add any special rules, features, files, branding, or details that should be included."
+                            ></textarea>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="generator-actions" role="group" aria-label="Custom GPT generator actions">
+                    <button id="generate-custom-gpt-package-button" class="primary-button" type="submit">
+                        Generate Custom GPT Package
+                    </button>
+
+                    <button id="randomize-custom-gpt-button" class="secondary-button" type="button">
+                        Randomize
+                    </button>
+
+                    <button id="clear-custom-gpt-button" class="secondary-button" type="button">
+                        Clear
+                    </button>
+                </div>
+            </form>
+
+            <section
+                id="custom-gpt-results"
+                class="custom-gpt-results"
+                aria-labelledby="custom-gpt-results-heading"
+                hidden
+            >
+                <div class="section-heading">
+                    <p class="section-label">Ready for the GPT Builder</p>
+                    <h2 id="custom-gpt-results-heading">Your Complete Custom GPT Package</h2>
+                </div>
+
+                <div class="custom-gpt-result-grid">
+                    <article class="custom-gpt-result-card">
+                        <div class="result-card-heading">
+                            <h3>GPT Name</h3>
+                            <button class="secondary-button custom-gpt-copy-button" type="button" data-copy-target="custom-gpt-name-output">Copy</button>
+                        </div>
+                        <textarea id="custom-gpt-name-output" rows="3" readonly></textarea>
+                    </article>
+
+                    <article class="custom-gpt-result-card">
+                        <div class="result-card-heading">
+                            <h3>Description</h3>
+                            <button class="secondary-button custom-gpt-copy-button" type="button" data-copy-target="custom-gpt-description-output">Copy</button>
+                        </div>
+                        <textarea id="custom-gpt-description-output" rows="6" readonly></textarea>
+                    </article>
+
+                    <article class="custom-gpt-result-card wide-result-card">
+                        <div class="result-card-heading">
+                            <h3>Complete Instructions</h3>
+                            <button class="secondary-button custom-gpt-copy-button" type="button" data-copy-target="custom-gpt-instructions-output">Copy</button>
+                        </div>
+                        <textarea id="custom-gpt-instructions-output" rows="24" readonly></textarea>
+                    </article>
+
+                    <article class="custom-gpt-result-card">
+                        <div class="result-card-heading">
+                            <h3>Conversation Starters</h3>
+                            <button class="secondary-button custom-gpt-copy-button" type="button" data-copy-target="custom-gpt-starters-output">Copy</button>
+                        </div>
+                        <textarea id="custom-gpt-starters-output" rows="10" readonly></textarea>
+                    </article>
+
+                    <article class="custom-gpt-result-card">
+                        <div class="result-card-heading">
+                            <h3>Suggested Knowledge Files</h3>
+                            <button class="secondary-button custom-gpt-copy-button" type="button" data-copy-target="custom-gpt-knowledge-output">Copy</button>
+                        </div>
+                        <textarea id="custom-gpt-knowledge-output" rows="10" readonly></textarea>
+                    </article>
+
+                    <article class="custom-gpt-result-card wide-result-card profile-prompt-result-card">
+                        <div class="result-card-heading">
+                            <h3>Profile-Image Prompt</h3>
+                            <button class="secondary-button custom-gpt-copy-button" type="button" data-copy-target="custom-gpt-profile-output">Copy</button>
+                        </div>
+                        <textarea id="custom-gpt-profile-output" rows="10" readonly></textarea>
+                    </article>
+                </div>
+
+                <div class="result-actions" role="group" aria-label="Custom GPT result actions">
+                    <button id="copy-custom-gpt-package-button" class="primary-button" type="button">
+                        Copy Everything
+                    </button>
+
+                    <button id="save-custom-gpt-project-button" class="secondary-button" type="button">
+                        Save to Project Library
+                    </button>
+                </div>
+
+                <p id="custom-gpt-status-message" class="status-message" aria-live="polite"></p>
+            </section>
+        </section>
+
+        <section
+            id="project-library-tool-panel"
+            class="creative-tool-panel project-library-tool"
+            role="tabpanel"
+            aria-labelledby="project-library-tool-tab"
+            hidden
+        >
+            <div class="section-heading">
+                <p class="section-label">Your connected creations</p>
+                <h2>Creative Project Library</h2>
+                <p>
+                    Packages created from the same image prompt are grouped
+                    together automatically as one creative project.
+                </p>
+            </div>
+
+            <div class="project-library-toolbar">
+                <div class="project-library-summary" aria-live="polite">
+                    <strong id="project-library-count">0 Projects</strong>
+                    <span id="project-library-item-count">0 saved packages</span>
+                </div>
+
+                <div class="project-library-controls">
+                    <label for="project-library-filter">Show</label>
+                    <select id="project-library-filter">
+                        <option value="all">All Projects</option>
+                        <option value="suno-music">Suno Music</option>
+                        <option value="marketing">Marketing</option>
+                        <option value="video-animation">Video Animation</option>
+                        <option value="custom-gpt">Custom GPT</option>
+                    </select>
+
+                    <button
+                        id="clear-project-library-button"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        Clear Library
+                    </button>
+                </div>
+            </div>
+
+            <div id="creative-project-list" class="creative-project-list">
+                <div class="project-library-empty">
+                    <span aria-hidden="true">📚</span>
+                    <h3>No saved projects yet</h3>
+                    <p>
+                        Create a package in Suno Music, Marketing, Video
+                        Animation, or Custom GPT, then choose Save to Project Library.
+                    </p>
+                </div>
+            </div>
+
+            <p id="project-library-status" class="status-message" aria-live="polite"></p>
+        </section>
     </main>
 
     <div class="page-decoration" aria-hidden="true">
@@ -461,5 +1940,18 @@
         <span>✨</span>
         <span>🌸</span>
     </div>
+
+    <footer class="site-footer">
+    <p>
+        © 2026 GlamorousGrammyGlowUp. All Rights Reserved.
+        <a
+            href="https://glamhustlehub.com"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Shop for More
+        </a>
+    </p>
+</footer>
 </body>
 </html>
