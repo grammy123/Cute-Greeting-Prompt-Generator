@@ -1471,6 +1471,7 @@ textarea + .lock-button {
         animation-iteration-count: 1 !important;
     }
 }
+<<<<<<< HEAD
 
 /* Floating Flowers and Sparkles */
 .generator {
@@ -2771,3 +2772,5 @@ textarea + .lock-button {
         flex: 1 1 100%;
     }
 }
+=======
+>>>>>>> 58521c75195de43175dc1a3edaf0de2f296205b2
