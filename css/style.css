@@ -822,6 +822,23 @@ textarea + .lock-button {
     border-left-color: var(--yellow-dark);
 }
 
+.bundle-prompt-card h4 {
+    margin: 0 0 0.65rem;
+    color: var(--purple-dark);
+    font-size: 1.08rem;
+}
+
+.bundle-prompt-card p {
+    margin: 0;
+    color: var(--text);
+}
+
+.bundle-copy-button {
+    min-height: 44px;
+    margin-top: 1rem;
+    padding: 0.65rem 1.15rem;
+}
+
 .status-message {
     min-height: 1.6rem;
     margin: 0.9rem 0 0;

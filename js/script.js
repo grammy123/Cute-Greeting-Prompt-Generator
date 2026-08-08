@@ -555,7 +555,34 @@ document.addEventListener("DOMContentLoaded", () => {
             const paragraph = document.createElement("p");
             paragraph.textContent = prompt;
 
-            promptCard.append(heading, paragraph);
+            const copyPromptButton = document.createElement("button");
+            copyPromptButton.className =
+                "bundle-copy-button secondary-button";
+            copyPromptButton.type = "button";
+            copyPromptButton.textContent = "Copy This Prompt";
+            copyPromptButton.setAttribute(
+                "aria-label",
+                `Copy the ${greeting} prompt`
+            );
+
+            copyPromptButton.addEventListener("click", async () => {
+                try {
+                    await copyText(prompt);
+                    copyPromptButton.textContent = "Copied!";
+                    setStatus(`${greeting} prompt copied.`);
+
+                    window.setTimeout(() => {
+                        copyPromptButton.textContent = "Copy This Prompt";
+                    }, 1800);
+                } catch (error) {
+                    setStatus(
+                        "That prompt could not be copied. Please select and copy it manually.",
+                        true
+                    );
+                }
+            });
+
+            promptCard.append(heading, paragraph, copyPromptButton);
             bundlePromptList.appendChild(promptCard);
         });
     }
