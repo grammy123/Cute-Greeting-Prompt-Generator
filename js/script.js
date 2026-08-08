@@ -2062,7 +2062,6 @@ document.addEventListener("DOMContentLoaded", () => {
         const paragraph = document.createElement("p");
         paragraph.textContent = prompt;
 
-<<<<<<< HEAD
         const copyPromptButton = document.createElement("button");
         copyPromptButton.className =
             "bundle-copy-button secondary-button";
@@ -2089,37 +2088,6 @@ document.addEventListener("DOMContentLoaded", () => {
                     true
                 );
             }
-=======
-            const copyPromptButton = document.createElement("button");
-            copyPromptButton.className =
-                "bundle-copy-button secondary-button";
-            copyPromptButton.type = "button";
-            copyPromptButton.textContent = "Copy This Prompt";
-            copyPromptButton.setAttribute(
-                "aria-label",
-                `Copy the ${greeting} prompt`
-            );
-
-            copyPromptButton.addEventListener("click", async () => {
-                try {
-                    await copyText(prompt);
-                    copyPromptButton.textContent = "Copied!";
-                    setStatus(`${greeting} prompt copied.`);
-
-                    window.setTimeout(() => {
-                        copyPromptButton.textContent = "Copy This Prompt";
-                    }, 1800);
-                } catch (error) {
-                    setStatus(
-                        "That prompt could not be copied. Please select and copy it manually.",
-                        true
-                    );
-                }
-            });
-
-            promptCard.append(heading, paragraph, copyPromptButton);
-            bundlePromptList.appendChild(promptCard);
->>>>>>> 58521c75195de43175dc1a3edaf0de2f296205b2
         });
 
         promptCard.append(
@@ -2642,7 +2610,6 @@ document.addEventListener("DOMContentLoaded", () => {
     generateAnotherButton.addEventListener("click", generateAnother);
     generateButton.addEventListener("click", () => {});
 
-<<<<<<< HEAD
     restoreGeneratorState();
     loadPromptHistory();
 });
@@ -6183,9 +6150,3 @@ document.addEventListener("DOMContentLoaded", () => {
         initializeCustomGptTool();
     }
 })();
-=======
-    updateCustomGreeting();
-    resetLockButtons();
-    setMode("single");
-});
->>>>>>> 58521c75195de43175dc1a3edaf0de2f296205b2
